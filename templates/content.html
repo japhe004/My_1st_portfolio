@@ -1,0 +1,138 @@
+{% load static %}
+{% load onePgFolio_extras %}
+<div id="content">
+			<div id="profile" class="section">
+				<div class="column col3">
+					<table id="bioinfo">
+						<tbody>
+							<tr>
+								<td class="odd">Name</td>
+								<td class="even">Japheth Agoro Barasa</td>
+							</tr>
+							<tr>
+								<td class="odd">Date of birth</td>
+								<td class="even">4th April,2004</td>
+							</tr>
+							<tr>
+								<td class="odd">Address</td>
+								<td class="even">Busia, Kenya</td>
+							</tr>
+							<tr>
+								<td class="odd">Languages</td>
+								<td class="even">English, UK</td>
+							</tr>
+							<tr>
+								<td class="odd">Phone</td>
+								<td class="even">+254 797 079 640</td>
+							</tr>
+							<tr>
+								<td class="odd">Website</td>
+								<td class="even">Agoro_Tech.com</td>
+							</tr>
+							<tr>
+								<td class="odd">Email</td>
+								<td class="even">japhethbarasa75@gmail.com</td>
+							</tr>
+						</tbody>
+					</table>
+					<ul class="social">
+						{% for s,t in both %}
+						<li><a href="{{ s.social_links }}" class="external" target="_blank" ><img src={% static "images/icons/"|ccat:t|ccat:".png" %} alt="{{ t }}" /></a></li>						
+						{% endfor %}
+					</ul>
+				</div>
+				<div class="own_img column col5 pl-50">
+					<img src="{% static "images/personal/image.png" %}" alt="Japheth_agoro_barasa" />
+					<p>I am an Applied Computer Science student with a strong interest in web development and software design. I enjoy building practical solutions using technologies like Python and Django, and I am continuously improving my skills in both front-end and back-end development. I am passionate about learning, problem-solving, and creating systems that are efficient, user-friendly, and scalable.</p>
+					<p><a href="#">Download PDF resume</a></p>
+				</div>
+			</div>			
+			<div id="resume" class="section">
+				<input type="checkbox" name="order" id="sorted_order"><label for="order"> Chronological order</label><br><br>
+				Japheth Barasa
+
+Web Developer | Software Developer <br>
+
+📧 Email: japhethbarasa75@gmail.com <br>
+
+📞 Phone: +254 797 079 640<br/>
+🌐 Portfolio: Agoro_Tech.com<br/>
+💻 GitHub: github.com/japhethbarasa<br/>
+<br/>
+<strong>Professional Summary</strong><br/>
+<br/>
+Detail-oriented and motivated web developer with hands-on experience building responsive websites and web applications using modern technologies. Strong foundation in frontend and backend development, with a focus on clean code, usability, and scalable solutions. Passionate about continuous learning and solving real-world problems through technology.<br/>
+<br/>
+<strong>Technical Skills</strong><br/>
+<br/>
+<u>Frontend Development</u><br/>
+HTML5, CSS3, JavaScript, Bootstrap<br/>
+<br/>
+<u>Backend Development</u><br/>
+Python, Django<br/>
+<br/>
+<u>Databases</u><br/>
+MySQL, SQLite<br/>
+<br/>
+<u>Tools & Technologies</u><br/>
+Git & GitHub, VS Code<br/>
+<br/>
+<strong>Projects</strong><br/>
+<br/>
+<u>Personal Portfolio Website</u><br/>
+Designed and developed a personal portfolio to showcase projects, skills, and resume.<br/>
+Implemented responsive design for optimal viewing across devices.<br/>
+Technologies: HTML, CSS, Bootstrap, Django<br/>
+<br/>
+<u>Student Management System (Academic Project)</u><br/>
+Developed a system to manage student records, courses, and basic authentication.<br/>
+Applied CRUD operations and database integration.<br/>
+Technologies: Python, Django, SQLite<br/>
+<br/>
+<strong>Education</strong><br/>
+<br/>
+<u>Applied Computer Science</u><br/>
+[Institution Name] - Present<br/>
+<br/>
+<strong>Practical Experience</strong><br/>
+<br/>
+<u>Web Development Practice & Academic Projects</u><br/>
+Built multiple web applications as part of coursework and self-practice.<br/>
+Applied software development principles, debugging, and version control.<br/>
+Collaborated on small projects and improved problem-solving skills through hands-on coding.<br/>
+<br/>
+<strong>Additional Information</strong><br/>
+<br/>
+Strong interest in web development and software engineering<br/>
+Good understanding of system analysis and design concepts<br/>
+Committed to learning new technologies and improving technical skills
+				{% include "resume.html" %}				   
+			</div> 
+			<div id="contact" class="section">
+				<div class="column col3">
+					<h3>Japheth Agoro Barasa</h3>
+					<p>Busia, Kenya</p>
+					<p>Agoro_Tech.com<br />
+						E-mail: japhethbarasa75@gmail.com</p>
+					<p>Telephone: +254 797 079 640<br />
+						Mobile: +254 797 079 640</p>
+				</div>
+				<div class="column col5 pl-50">
+					<h3>Send a message</h3>
+					<form id="contactform" method="post" action="user_feedback/">						
+						{% include "feedback.html" %}						
+						<p class="column col8"><input class="button" type="submit" value="Submit" /></p>
+						<p class="column col8">{% csrf_token %}</p>
+					</form>
+				</div>
+				<!-- 
+					<form id="contactform">
+						<p class="column col4"><label for="name">Name:</label><input type="text" name="name" id="name" placeholder="your full name"/></p>
+						<p class="column col4"><label for="email">E-mail:</label><input type="text" name="email" id="email" placeholder="your email ID"/></p>
+						<p class="column col8"><label for="message">Message:</label><textarea rows="5" name="message" id="message" placeholder="Hey Aseem..."></textarea></p>
+						<p class="column col8"><input class="button" type="button" value="Submit" /></p>
+					</form>	
+				</div> -->
+			</div>
+		</div>
+

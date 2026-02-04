@@ -1,0 +1,13 @@
+*.pyc
+*~
+__pycache__
+.vscode
+db.sqlite3
+/Scripts
+/tcl
+/ignore
+/Include
+/Lib
+/*.png
+ayadav-onePagePortfolio.txt
+django-resume-template.code-workspace
